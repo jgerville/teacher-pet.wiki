@@ -1,4 +1,4 @@
-### Technologies:
+### Technologies
 
 * Node.js
 * React
@@ -11,7 +11,7 @@
 * Bootstrap
 * JwT
 
-### Challenges:
+### Challenges
 
 * Becoming familiar with backend MERN technology
 * Structuring feedback form schema to easily extrapolate data to the frontend
