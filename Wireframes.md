@@ -1,17 +1,17 @@
 ## login page
-![login page](https://i.imgur.com/98hB6nc.png)
+![login page](https://share.balsamiq.com/c/oKLavsePFYSb3hr1oK2QLy.png)
 
 ## signup modal
-![signup modal](https://i.imgur.com/B1wCnmn.png)
+![signup modal](https://share.balsamiq.com/c/iU3Tvg7btuCaUAP3Gdop8J.png)
 
 ## class index
-![class index](https://i.imgur.com/JgfAWt0.png)
+![class index](https://share.balsamiq.com/c/uxwGY5XSvjds8kmpPRq23s.png)
 
 ## student index
-![student index](https://i.imgur.com/g7xnKvj.png)
+![student index](https://share.balsamiq.com/c/7ffbV8sSQ6mBjYThWwsU9T.png)
 
 ## student show
-![student show](https://i.imgur.com/GPn967O.png)
+![student show](https://share.balsamiq.com/c/fsFsw1yZoarQUd3ckMhV9a.png)
 
 ## report form
-![report form (incomplete wireframe)](https://i.imgur.com/WMd1GfK.png)
+![report form (incomplete wireframe)](https://share.balsamiq.com/c/nitbFH2L9mYwoabZs9Vd6e.png)
