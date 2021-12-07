@@ -10,6 +10,9 @@
 ## student index
 ![student index](https://share.balsamiq.com/c/7ffbV8sSQ6mBjYThWwsU9T.png)
 
+## student creation
+![student creation](https://share.balsamiq.com/c/nW6h44kodcEH8MkxP7qZCB.png)
+
 ## student show
 ![student show](https://share.balsamiq.com/c/fsFsw1yZoarQUd3ckMhV9a.png)
 
