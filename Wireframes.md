@@ -7,7 +7,7 @@
 ## class index
 ![class index](https://share.balsamiq.com/c/uxwGY5XSvjds8kmpPRq23s.png)
 
-## student index
+## class show page (student index is the grid)
 ![student index](https://share.balsamiq.com/c/7ffbV8sSQ6mBjYThWwsU9T.png)
 
 ## student creation
