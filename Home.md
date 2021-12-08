@@ -1,6 +1,6 @@
 ### Welcome to the Teacher's Pet wiki!
 
-[Live Link Placeholder](https://github.com/jgerville/teacher-pet)
+[Live Link](https://teacher-pet.herokuapp.com/)
 
 ### Teacher's Pet Proposal Documents
 
