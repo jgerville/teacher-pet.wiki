@@ -1,6 +1,6 @@
 ### Welcome to the Teacher's Pet wiki!
 
-[Live Link](https://teacher-pet.herokuapp.com/)
+[Live Link](https://teacherspet.io/)
 
 ### Teacher's Pet Proposal Documents
 
